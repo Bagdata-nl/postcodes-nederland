@@ -4,7 +4,7 @@ Alle 4.074 Nederlandse postcodegebieden op vier cijfers, met woonplaats, gemeent
 coördinaten. Open data uit de Basisregistratie Adressen en Gebouwen (BAG), elke maand bijgewerkt.
 Gratis, zonder account, ook voor commercieel gebruik.
 
-**Stand:** BAG-peildatum 10 november 2026 · 4.074 postcodegebieden · 342 gemeenten
+**Stand:** BAG-peildatum 9 december 2026 · 4.074 postcodegebieden · 342 gemeenten
 
 ## Downloaden
 
@@ -26,9 +26,9 @@ Wat er per maand veranderde staat in [CHANGELOG.md](CHANGELOG.md).
 
 | postcode4 | woonplaats | gemeente | provincie | aantalAdressen | lat | lon |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1011 | Amsterdam | Amsterdam | Noord-Holland | 7673 | 52.3709920 | 4.9041730 |
-| 1012 | Amsterdam | Amsterdam | Noord-Holland | 9356 | 52.3735030 | 4.8950940 |
-| 1013 | Amsterdam | Amsterdam | Noord-Holland | 15083 | 52.3878110 | 4.8837060 |
+| 1011 | Amsterdam | Amsterdam | Noord-Holland | 7674 | 52.3709940 | 4.9041710 |
+| 1012 | Amsterdam | Amsterdam | Noord-Holland | 9368 | 52.3735000 | 4.8950880 |
+| 1013 | Amsterdam | Amsterdam | Noord-Holland | 15079 | 52.3878070 | 4.8837130 |
 
 GitHub toont [pc4.geojson](data/pc4.geojson) als kaart, met één punt per postcodegebied.
 
@@ -144,7 +144,7 @@ adressen van Nederland met BAG-id's, staan op [bagdata.nl](https://bagdata.nl/?u
 
 All 4.074 four-digit postcode areas (PC4) of the Netherlands with place, municipality, province and
 coordinates, from the Dutch national register of addresses and buildings (BAG). Updated every month; this
-version reflects the register on 2026-11-10. `pc4.*` is public domain (CC0). `pc4-cbs.*` adds
+version reflects the register on 2026-12-09. `pc4.*` is public domain (CC0). `pc4-cbs.*` adds
 population, household and housing figures from Statistics Netherlands (CBS, 2024) under CC BY 4.0.
 Column names are Dutch: `woonplaats` is the place, `gemeente` the municipality, `aantalAdressen` the
 number of addresses.

@@ -5,8 +5,8 @@ type: dataset
 authors:
   - name: "BAGdata.nl"
     website: "https://bagdata.nl/"
-version: "2026-11-10_cbs2024"
-date-released: "2026-11-10"
+version: "2026-12-09_cbs2024"
+date-released: "2026-12-09"
 url: "https://bagdata.nl/"
 repository-code: "https://github.com/Bagdata-nl/postcodes-nederland"
 license: CC0-1.0

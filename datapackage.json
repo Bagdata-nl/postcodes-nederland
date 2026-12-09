@@ -2,8 +2,8 @@
   "name": "postcodes-nederland-pc4",
   "title": "Postcodes Nederland (PC4)",
   "description": "Alle Nederlandse postcodegebieden op vier cijfers met woonplaats, gemeente, provincie en coördinaten uit de BAG, en kerncijfers van het CBS.",
-  "version": "2026-11-10_cbs2024",
-  "created": "2026-11-10T10:34:55Z",
+  "version": "2026-12-09_cbs2024",
+  "created": "2026-12-09T07:45:01Z",
   "homepage": "https://bagdata.nl/",
   "keywords": [
     "postcode",
@@ -22,7 +22,7 @@
   ],
   "sources": [
     {
-      "title": "BAG, Kadaster (peildatum 2026-11-10)",
+      "title": "BAG, Kadaster (peildatum 2026-12-09)",
       "path": "https://www.kadaster.nl/zakelijk/registraties/basisregistraties/bag"
     },
     {
